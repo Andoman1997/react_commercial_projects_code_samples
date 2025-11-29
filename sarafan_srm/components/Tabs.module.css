@@ -1,0 +1,26 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.buttons.leftSided {
+  justify-content: flex-start;
+}
+
+.active {
+  background-color: #1976d2 !important;
+  color: #fff !important;
+}
+
+.contentContainer {
+  transition: opacity 0.2s ease;
+}
+

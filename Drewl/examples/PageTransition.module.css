@@ -1,0 +1,30 @@
+.animationInActive {
+  transition: var(--delay) transform, var(--delay) opacity;
+}
+
+.animationIn {
+  transform: translateX(-80vw);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.animationOutActive {
+  transition: var(--delay) transform, var(--delay) opacity;
+}
+
+.animationOut {
+  transform: translateX(80vw);
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion) {
+  .animationOut {
+    transform: none;
+  }
+
+  .animationIn {
+    transform: none;
+  }
+}
+
